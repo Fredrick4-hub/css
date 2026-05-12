@@ -1,0 +1,227 @@
+:root {
+
+  --primary-color: #FFFFFF;
+  --muted-color: #F9FAFB;
+  --secondary-color: #1F2937;
+  --accent-color: #2563EB;
+
+  --section-padding: 5% 10%;
+  --header-padding: 0% 5%;
+  --btn-padding: 1rem 3rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.site-header {
+  padding: var(--header-padding);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--secondary-color);
+  min-height: 7rem;
+}
+
+.site-header a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+.branding {
+  font-size: 3.5rem;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+}
+
+.nav-list li {
+  margin-left: 2rem;
+  font-size: 1.1rem;
+}
+
+.btn {
+  padding: var(--btn-padding);
+  border-radius: 9999px;
+  font-size: 1.3rem;
+}
+
+.btn-primary {
+  background: var(--accent-color);
+  color: var(--primary-color);
+}
+
+.hero {
+  padding: var(--section-padding);
+  height: calc(100vh - 7rem);
+  background: url(/images/hero.jpg) rgba(0, 0, 0, .4);
+  background-blend-mode: multiply;
+  background-size: cover;
+  display: grid;
+  align-items: end;
+  color: var(--primary-color);
+}
+
+.hero-text {
+  margin-bottom: 1rem;
+}
+
+.hero-text h1 {
+  font-size: 4.5rem;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin: 1rem 0rem;
+}
+
+.hero-actions {
+  padding-top: 1rem;
+}
+
+.hero-actions a {
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background: var(--muted-color);
+  color: var(--secondary-color);
+}
+
+.btn-outline {
+  border: 1px solid var(--accent-color);
+  color: var(--muted-color);
+}
+
+.impact {
+  padding: var(--section-padding);
+}
+
+.impact h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--secondary-color);
+}
+
+.offers {
+  text-align: center;
+  list-style: none;
+  color: var(--secondary-color);
+}
+
+.pricing {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.price-card {
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  background: var(--secondary-color);
+  border-radius: 2rem;
+  color: var(--muted-color);
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, .5);
+  transition: all 0.4s ease-in-out;
+}
+
+.price-card h3 {
+  font-size: 1.8rem;
+}
+
+.price-card p {
+  margin: 1rem 0;
+}
+
+.price-card h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.price-card ul {
+  margin: 0.9rem 2rem 2rem;
+  list-style: circle;
+}
+
+.price-card a {
+  margin-top: auto;
+  align-self: flex-start;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+.featured {
+  border: 3px solid orange;
+}
+
+.price-card:hover{
+  transform: translate(0px,-5px);
+  box-shadow: 5px 5px 12px rgba(0, 0, 0, .5);
+}
+
+.site-footer{
+  padding: var(--section-padding);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  background-color: var(--secondary-color);
+}
+
+.site-footer a{
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+.footer-logo{
+  font-size: 2.1rem;
+}
+
+.site-footer h3{
+  text-transform: capitalize;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+}
+
+.site-footer p{
+  margin-top: 0.5rem;
+  color: var(--primary-color);
+}
+
+.site-footer li{
+  list-style: none;
+  margin-bottom: 0.5rem;
+}
+
+small{
+  margin-top: 1.5rem;
+  grid-column: 1 / -1;
+  color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+  .header-nav {
+    display: none;
+  }
+
+  .pricing {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer{
+    grid-template-columns: 1fr;
+  }
+}

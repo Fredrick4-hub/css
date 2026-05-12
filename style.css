@@ -1,0 +1,176 @@
+  /* 
+:root{
+  --primary-color: rgba(205, 250, 24, 0.7);
+  --muted-color: gray;
+  --button-primary: rgba(0, 0, 0, .9);
+
+  --header-padding: 0 5%;
+  --section-padding: 5% 5%;
+
+}
+
+*, *::before, *::after{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-color: azure;
+}
+
+.site-main{
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.site-header{
+  padding: var(--header-padding);
+  min-height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--primary-color);
+  font-size: 1.3rem;
+}
+
+.site-header a{
+  text-decoration: none;
+}
+
+
+.nav-list{
+  display: flex;
+  list-style: none;
+}
+
+.site-header li{
+  margin-left: 15px;
+}
+
+
+
+.btn{
+  padding: 1rem 3rem;
+  border-radius: 9999px;
+}
+
+.btn-primary{
+  background: var(--button-primary);
+  color: white;
+}
+
+.content{
+  height: calc(100vh - 100px);
+  background: url(/images/hero.jpg ) rgba(0, 0, 0, .5);
+  background-blend-mode: multiply;
+  background-size: cover;
+  padding: var(--section-padding);
+  display: grid;
+  place-items: center;
+  color: white;
+}
+
+.content h1{
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  text-transform: capitalize;
+}
+
+.content p{
+  font-size: 1.5rem;
+}
+
+.hero-text {
+  text-align: center;
+}
+
+.content a{
+  text-decoration: none;
+  margin-left: 10px;
+}
+
+
+.hero-actions{
+  margin-top: 3rem;
+}
+
+.btn-secondary{
+  background: var(--muted-color);
+  color: white;
+}
+
+.btn-outline {
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+}
+
+.impact {
+  padding: var(--section-padding);
+}
+
+.impact h2 {
+  text-align: center;
+  font-size: 2rem;
+  text-transform: capitalize;
+}
+
+.offers {
+  margin: 1rem 0rem 3rem;
+  list-style: none;
+  text-align: center;
+}
+
+.pricing {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+ 
+.price-card {
+  padding: 5rem 1.5rem; 
+  display: flex;
+  flex-direction: column;
+  border: 1px solid cadetblue;
+  border-radius: 20px;
+  background-color: cadetblue;
+  box-shadow: 0px 3px 12px rgba(0, 0, 0, .4);
+}
+
+.price-card p{
+  margin: 0.4rem 0;
+}
+
+.price-card h3 {
+  font-size: 1.5rem;
+}
+
+.price-card ul {
+  margin: 0.9rem 2rem 2rem;
+  list-style: disc;
+}
+
+.price-card a {
+  margin-top: auto;
+  align-self: flex-start;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+.featured {
+  border: 2px solid coral;
+}
+
+@media (max-width: 768px){
+  .nav-list{
+    display: none;
+  }
+
+  .pricing{
+    grid-template-columns: 1fr;
+  }
+}
+
+
